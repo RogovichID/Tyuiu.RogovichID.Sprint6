@@ -20,6 +20,8 @@ namespace Tyuiu.RogovichID.Sprint6.Task5.V13
 
                 double[] allValues = ds.LoadFromDataFile(path);
 
+                double[] numbers = ds.LoadFromDataFile(path);
+
                 double[] filteredValues = allValues
                     .Where(x => x < 10)
                     .ToArray();
