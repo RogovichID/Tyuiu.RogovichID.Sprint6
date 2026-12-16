@@ -1,22 +1,26 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint6;
+
 using System.Globalization;
+
 namespace Tyuiu.RogovichID.Sprint6.Task5.V13.Lib
 {
-    public class DataService : ISprint6Task5V13
+    public class DataService
     {
         public double[] LoadFromDataFile(string path)
         {
             string text = File.ReadAllText(path);
 
             string[] parts = text.Split(
-                new char[] { ' ', '\n', '\r', '\t', ';', ',' },
+                new char[] { ' ', '\n', '\r', '\t', ';' },
                 StringSplitOptions.RemoveEmptyEntries);
 
             List<double> result = new List<double>();
 
             foreach (string part in parts)
             {
-                if (double.TryParse(part,
+                string numberText = part.Replace(',', '.');
+
+                if (double.TryParse(numberText,
                     NumberStyles.Float,
                     CultureInfo.InvariantCulture,
                     out double number))
@@ -32,4 +36,3 @@ namespace Tyuiu.RogovichID.Sprint6.Task5.V13.Lib
         }
     }
 }
-
