@@ -6,7 +6,7 @@ namespace Tyuiu.RogovichID.Sprint6.Task0.V25.Lib
         public double Calculate(int x)
         {
             double result = x / Math.Sqrt(x * x + x);
-            return result;
+            return Math.Round(result,3);
         }
     }
 }
