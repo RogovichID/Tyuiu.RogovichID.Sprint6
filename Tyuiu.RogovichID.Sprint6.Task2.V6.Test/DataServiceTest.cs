@@ -14,24 +14,24 @@ namespace Tyuiu.RogovichID.Sprint6.Task2.V6.Test
 
             double[] expected =
             {
-                59.486,
-                38.466,
-                -2.813,
-                -19.669,
-                -8.415,
-                0.571,
-                -6.297,
-                -20.143,
-                -3.511,
-                38.128,
-                59.601
+                59.48,
+                38.46,
+                -2.81,
+                -19.66,
+                -8.41,
+                0.57,
+                -6.29,
+                -20.14,
+                -3.51,
+                38.12,
+                59.60
             };
 
             Assert.AreEqual(expected.Length, result.Length);
 
             for (int i = 0; i < expected.Length; i++)
             {
-                Assert.AreEqual(expected[i], result[i], 0.001);
+                Assert.AreEqual(expected[i], result[i]);
             }
         }
 

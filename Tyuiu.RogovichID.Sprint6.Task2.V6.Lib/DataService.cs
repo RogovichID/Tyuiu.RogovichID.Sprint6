@@ -23,7 +23,7 @@ namespace Tyuiu.RogovichID.Sprint6.Task2.V6.Lib
                     double y = Math.Cos(x) / denominator
                                - Math.Sin(x) * 12 * x + 2;
 
-                    result[i] = Math.Round(y, 3);
+                    result[i] = Math.Round(y, 2);
                 }
             }
 
