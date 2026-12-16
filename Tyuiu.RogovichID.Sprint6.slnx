@@ -5,8 +5,13 @@
     <Project Path="Tyuiu.RogovichID.Sprint6.Task0.V25/Tyuiu.RogovichID.Sprint6.Task0.V25.csproj" />
   </Folder>
   <Folder Name="/Task1/">
+    <Project Path="Tyuiu.RogovichID.Sprint6.Task1.V28.Lib/Tyuiu.RogovichID.Sprint6.Task1.V28.Lib.csproj" Id="8042391a-6843-41a6-81e9-e06432f0a286" />
     <Project Path="Tyuiu.RogovichID.Sprint6.Task1.V28.Test/Tyuiu.RogovichID.Sprint6.Task1.V28.Test.csproj" Id="9edc5562-b45f-4556-9cbe-d8c6caf5afea" />
     <Project Path="Tyuiu.RogovichID.Sprint6.Task1.V28/Tyuiu.RogovichID.Sprint6.Task1.V28.csproj" Id="8c7f54c3-73fa-4741-b14d-3d29b0e71f68" />
   </Folder>
-  <Project Path="Tyuiu.RogovichID.Sprint6.Task1.V28.Lib/Tyuiu.RogovichID.Sprint6.Task1.V28.Lib.csproj" Id="8042391a-6843-41a6-81e9-e06432f0a286" />
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.RogovichID.Sprint6.Task2.V6.Lib/Tyuiu.RogovichID.Sprint6.Task2.V6.Lib.csproj" Id="440a0cd9-3e4d-4408-bd0f-f254a53a9f10" />
+    <Project Path="Tyuiu.RogovichID.Sprint6.Task2.V6.Test/Tyuiu.RogovichID.Sprint6.Task2.V6.Test.csproj" Id="6f1ab3e4-ff96-44c6-aa39-2391e8395406" />
+    <Project Path="Tyuiu.RogovichID.Sprint6.Task2.V6/Tyuiu.RogovichID.Sprint6.Task2.V6.csproj" Id="acbc7a81-ecf5-4bb9-9893-1d3cf93dd50f" />
+  </Folder>
 </Solution>
