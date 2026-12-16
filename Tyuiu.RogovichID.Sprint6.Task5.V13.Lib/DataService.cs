@@ -1,36 +1,34 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint6;
-
 namespace Tyuiu.RogovichID.Sprint6.Task5.V13.Lib
 {
-    public class DataService : ISprint6Task5V13
+    public class DataService
     {
         public double[] LoadFromDataFile(string path)
         {
-            if (!File.Exists(path))
-            {
-                throw new FileNotFoundException("Файл не найден!", path);
-            }
-
             string text = File.ReadAllText(path);
 
-            var matches = System.Text.RegularExpressions.Regex.Matches(
-                text,
-                @"[-+]?(?:\d+(?:[.,]\d*)?|[.,]\d+)(?:[eE][-+]?\d+)?");
+            string[] parts = text.Split(
+                new char[] { ' ', '\n', '\r', '\t', ';', ',' },
+                StringSplitOptions.RemoveEmptyEntries);
 
-            double[] result = new double[matches.Count];
+            List<double> result = new List<double>();
 
-            for (int i = 0; i < matches.Count; i++)
+            foreach (string part in parts)
             {
-                string number = matches[i].Value.Replace(',', '.');
-
-                double value = double.Parse(
-                    number,
-                    System.Globalization.CultureInfo.InvariantCulture);
-
-                result[i] = Math.Round(value, 3);
+                if (double.TryParse(part,
+                    NumberStyles.Float,
+                    CultureInfo.InvariantCulture,
+                    out double number))
+                {
+                    if (number < 10)
+                    {
+                        result.Add(Math.Round(number, 3));
+                    }
+                }
             }
 
-            return result;
+            return result.ToArray();
         }
     }
 }
+
