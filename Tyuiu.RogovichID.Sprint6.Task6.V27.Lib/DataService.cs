@@ -7,16 +7,16 @@ namespace Tyuiu.RogovichID.Sprint6.Task6.V27.Lib
         {
             string text = File.ReadAllText(path);
 
-            string[] words = System.Text.RegularExpressions.Regex
-                .Matches(text, @"[\p{L}\p{N}]+")
-                .Select(match => match.Value)
-                .ToArray();
+            string[] words = text.Split(
+                new char[] { ' ', '\n', '\r', '\t' },
+                StringSplitOptions.RemoveEmptyEntries
+            );
 
             List<string> result = new List<string>();
 
             foreach (string word in words)
             {
-                if (word.Contains('H') || word.Contains('h'))
+                if (word.Contains('H'))
                 {
                     result.Add(word);
                 }
@@ -24,5 +24,6 @@ namespace Tyuiu.RogovichID.Sprint6.Task6.V27.Lib
 
             return string.Join(" ", result);
         }
+
     }
 }
