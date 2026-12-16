@@ -32,8 +32,16 @@ namespace Tyuiu.RogovichID.Sprint6.Task7.V17.Lib
                 }
             }
 
+            // Изменяем четные числа во второй строке
+            for (int j = 0; j < columns; j++)
+            {
+                if (matrix[1, j] % 2 == 0)
+                {
+                    matrix[1, j] = 4;
+                }
+            }
+
             return matrix;
         }
     }
 }
-
