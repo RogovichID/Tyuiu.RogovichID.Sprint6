@@ -2,7 +2,7 @@
 
 namespace Tyuiu.RogovichID.Sprint6.Task3.V1.Lib
 {
-    public class DataService
+    public class DataService : ISprint6Task3V1
     {
         public int[,] Calculate(int[,] matrix)
         {
