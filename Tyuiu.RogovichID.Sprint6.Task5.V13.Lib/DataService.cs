@@ -4,7 +4,7 @@ using System.Globalization;
 
 namespace Tyuiu.RogovichID.Sprint6.Task5.V13.Lib
 {
-    public class DataService
+    public class DataService : ISprint6Task5V13
     {
         public double[] LoadFromDataFile(string path)
         {
